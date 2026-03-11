@@ -1,0 +1,10 @@
+[project]
+name = "emergency-routing"
+version = "0.1.0"
+description = "A* Algorithm for Efficient Route Planning of Emergency Response Vehicles"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "customtkinter>=5.2.0",
+    "pillow>=10.0.0",
+]
